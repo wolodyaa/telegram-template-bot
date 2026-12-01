@@ -11,9 +11,9 @@ from app.handlers import router
 async def main():
     bot = Bot(TOKEN)
     dp = Dispatcher()
-    dp.start_polling(bot)
     await dp.include_router(router)
-
+    await dp.start_polling(bot)
+    
 
 if __name__ == "__main__":
     try:
