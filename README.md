@@ -21,4 +21,4 @@ Save time on boilerplate code and start writing your bot's business logic right 
 2. Install dependencies:
    ```bash
    pip install aiogram
-3. Change TOKEN to your token from BotFather
+3. Change TOKEN in **config.py** to your token from BotFather
